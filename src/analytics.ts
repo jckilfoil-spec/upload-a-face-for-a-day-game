@@ -1,20 +1,18 @@
 /**
- * Analytics call sites.
+ * Analytics call sites — INERT.
  *
- * The actual PostHog initialization + cookie-consent gating + global error
- * listeners + Tally postMessage handler all live in the inline `<script>` in
- * `index.html` (per HANDOFF: must run in <head> before any other custom script).
+ * This game collects NOTHING and sends NOTHING. There is no analytics provider
+ * wired in (PostHog and the Tally feedback widget were both removed to keep the
+ * game COPPA-clean for kids/family).
  *
- * That inline script:
- *   1. Sets `window.track = function () {}` immediately as a no-op shim — so
- *      callsites are safe to fire from page-load forward, even before consent.
- *   2. On user `Accept`, loads the PostHog snippet, initializes it, then
- *      replaces `window.track` with the real `ph.capture` wrapper.
- *   3. On user `Decline`, never loads PostHog. `window.track` stays a no-op.
+ * The inline `<script>` in `index.html` sets `window.track` to a permanent
+ * no-op. It is never replaced with a real tracker, so every `track(...)` call
+ * below is a safe no-op. This typed module is kept only so the existing call
+ * sites in `src/` compile and stay framework-agnostic; if a future build ever
+ * wants real analytics, this is the single seam to wire it through.
  *
- * This module is the typed surface that game code imports. It just forwards to
- * `window.track` if present. That keeps consent gating in one place (the
- * inline script) and lets game code stay framework-agnostic.
+ * Do NOT re-introduce a network beacon here without an explicit decision —
+ * the privacy guarantee in `public/privacy.html` depends on this staying inert.
  */
 
 declare global {
@@ -43,7 +41,7 @@ export type AnalyticsEvent =
   | 'share_link_copied'
   | 'share_native_used';
 
-/** Send an analytics event. No-op if PostHog isn't initialized (pre-consent or declined). */
+/** Forwards to window.track, which is a permanent no-op — nothing is sent anywhere. */
 export function track(event: AnalyticsEvent, props?: Record<string, unknown>): void {
   if (typeof window !== 'undefined' && typeof window.track === 'function') {
     window.track(event, props);

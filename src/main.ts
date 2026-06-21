@@ -33,15 +33,15 @@ const router = new Router((route, nav): Cleanup => {
 });
 
 function mountRoute(host: HTMLElement, route: Route, nav: (r: Route) => void): Cleanup {
-  // Hide the floating Feedback button during gameplay so it doesn't sit on top
-  // of the canvas HUD. CSS rule: body.gameplay-active .feedback-btn { display: none }.
+  // Body-class hooks kept for any "in gameplay vs. out of gameplay" CSS.
+  // (Previously these hid the Tally feedback button + cookie banner, both of
+  // which were removed during the privacy strip.)
   document.body.classList.toggle('gameplay-active', route.name === 'game');
-  // Hide the cookie consent banner on the win screen so it doesn't sit over the celebration.
   document.body.classList.toggle('final-screen', route.name === 'win');
 
-  // Analytics: every screen transition fires `screen_viewed` (with timing for
-  // the previous screen). Landing on title/characters from elsewhere also fires
-  // `back_to_menu` per the event matrix.
+  // Screen-transition bookkeeping. `track(...)` is an inert no-op (no analytics
+  // provider is wired in — see src/analytics.ts), but recordScreenTransition
+  // still maintains the in-memory current-screen timer used by callers.
   const transition = recordScreenTransition(route.name);
   track('screen_viewed', {
     screen_name: route.name,

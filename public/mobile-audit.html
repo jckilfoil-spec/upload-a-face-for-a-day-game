@@ -1,10 +1,17 @@
 <!doctype html>
+<!--
+  DEV-ONLY responsive-audit harness. Not linked from the game. It contains no
+  analytics or telemetry of its own — it just iframes the game at several device
+  widths. (The game itself collects nothing post privacy-strip, so these frames
+  load no PostHog/Tally either.) Marked noindex; safe if it ships, but it's a
+  developer tool, not part of the player experience.
+-->
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex" />
-  <title>Mobile audit — A Game for Dad</title>
+  <title>Mobile audit — A Game for Dad (dev only)</title>
   <style>
     :root { color-scheme: dark; }
     * { box-sizing: border-box; }

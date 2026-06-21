@@ -134,54 +134,8 @@ img {
   transform: none;
 }
 
-/* ---------- Feedback floating button ----------
-   Persistent across all non-gameplay screens. main.ts toggles
-   body.gameplay-active when the game screen mounts; this hides the
-   button during play so it doesn't sit on top of the canvas HUD. */
-.feedback-btn {
-  position: fixed;
-  /* env() respects iPhone home-indicator + landscape notch so the FAB is never
-     under the gesture area. Falls back to var(--s-4) on browsers without env(). */
-  bottom: max(var(--s-4), env(safe-area-inset-bottom));
-  right: max(var(--s-4), env(safe-area-inset-right));
-  z-index: 9999;
-  padding: 10px 18px;
-  border: none;
-  border-radius: 999px;
-  background: var(--c-primary);
-  color: #fff;
-  font-family: var(--font-display);
-  font-size: 0.95rem;
-  font-weight: 600;
-  cursor: pointer;
-  opacity: 0.95;
-  box-shadow: 0 4px 12px rgba(42, 31, 26, 0.18);
-  transition: transform 0.15s var(--ease-out), opacity 0.15s var(--ease-out), background 0.15s var(--ease-out);
-  min-height: 44px;
-  -webkit-tap-highlight-color: transparent;
-  touch-action: manipulation;
-}
-@media (hover: hover) and (pointer: fine) {
-  .feedback-btn:hover {
-    transform: scale(1.05);
-    opacity: 1;
-    background: var(--c-primary-hover);
-  }
-}
-.feedback-btn:focus-visible {
-  outline: 3px solid var(--c-text);
-  outline-offset: 3px;
-  opacity: 1;
-}
-body.gameplay-active .feedback-btn { display: none; }
-@media (max-width: 600px) {
-  .feedback-btn {
-    bottom: var(--s-3);
-    right: var(--s-3);
-    font-size: 0.85rem;
-    padding: 9px 14px;
-  }
-}
+/* (The Tally feedback floating button + its styles were removed during the
+   privacy strip — the game embeds no third-party feedback widget.) */
 
 /* ---------- Layouts ---------- */
 .screen {
@@ -1693,60 +1647,9 @@ body.force-touch .controls-banner { display: none; }
 .text-center { text-align: center; }
 .muted { color: var(--c-text-muted); }
 
-/* ---------- Cookie consent banner ----------
-   Shown only on first load (or until decision is made). Decision persists in
-   localStorage.cookie_consent. Hidden during gameplay AND on the final win
-   screen so the celebration moment isn't disturbed. The actual binding +
-   PostHog gating happens in the inline <script> in index.html. */
-.cookie-consent {
-  position: fixed;
-  left: var(--s-4);
-  right: var(--s-4);
-  bottom: max(var(--s-4), env(safe-area-inset-bottom));
-  z-index: 10000;
-  max-width: 720px;
-  margin: 0 auto;
-  background: var(--c-card);
-  color: var(--c-text);
-  border-radius: var(--r-lg);
-  padding: 14px 18px;
-  display: flex;
-  gap: var(--s-3);
-  align-items: center;
-  justify-content: space-between;
-  box-shadow: 0 6px 24px rgba(42, 31, 26, 0.18);
-  font-family: var(--font-display);
-  font-size: 0.9rem;
-  line-height: 1.4;
-  flex-wrap: wrap;
-}
-.cookie-consent__text { margin: 0; flex: 1 1 280px; color: var(--c-text); }
-.cookie-consent__text a { color: var(--c-primary); }
-.cookie-consent__actions { display: flex; gap: var(--s-2); }
-.cookie-btn {
-  padding: 8px 14px;
-  border-radius: 999px;
-  font-family: var(--font-display);
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-  min-height: 36px;
-  border: none;
-  -webkit-tap-highlight-color: transparent;
-  touch-action: manipulation;
-  transition: opacity 120ms ease, background 120ms ease;
-}
-.cookie-btn--primary { background: var(--c-text); color: #fff; }
-.cookie-btn--ghost { background: transparent; color: var(--c-text-muted); }
-@media (hover: hover) and (pointer: fine) {
-  .cookie-btn:hover { opacity: 0.85; }
-}
-.cookie-btn:focus-visible {
-  outline: 3px solid var(--c-primary);
-  outline-offset: 2px;
-}
-body.gameplay-active .cookie-consent,
-body.final-screen .cookie-consent { display: none; }
+/* (The cookie-consent banner + its styles were removed during the privacy
+   strip — the game sets no analytics cookies, so there is nothing to consent
+   to and no banner to show.) */
 
 /* ---------- Accessibility body classes ----------
    Toggled from settings ▸ Accessibility (state.ts holds the flags).
@@ -1767,8 +1670,7 @@ body.reduce-motion *::after {
    Canvas-side outlines (platforms, hero, enemies) are a separate render pass. */
 body.hc .game-hud__char,
 body.hc .controls-banner,
-body.hc .settings-panel,
-body.hc .cookie-consent {
+body.hc .settings-panel {
   border: 2px solid var(--c-text);
 }
 body.hc .game-hud__char,
@@ -1784,7 +1686,7 @@ body.hc .settings-section-arrow {
   color: var(--c-text);
 }
 
-/* Larger text: ~15% bump on the in-game/HUD/settings/cookie chrome.
+/* Larger text: ~15% bump on the in-game/HUD/settings chrome.
    Avoids changing canvas text (timer pill, score) since canvas is fixed-pixel. */
 body.lg-text .game-hud__char,
 body.lg-text .controls-banner,
@@ -1792,8 +1694,6 @@ body.lg-text .settings-panel,
 body.lg-text .settings-row label,
 body.lg-text .settings-row__hint,
 body.lg-text .settings-section-header,
-body.lg-text .cookie-consent,
-body.lg-text .toggle,
-body.lg-text .feedback-btn {
+body.lg-text .toggle {
   font-size: 1.15em;
 }
