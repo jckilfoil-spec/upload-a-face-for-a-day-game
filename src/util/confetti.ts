@@ -13,7 +13,7 @@ interface Particle {
   life: number;
 }
 
-const PALETTE = ['#F4A56C', '#FBEFD9', '#7BA888', '#6FB5A8', '#A8E6DC', '#E89554', '#C75D5D'];
+const PALETTE = ['#E0883C', '#F8DCA6', '#5F9A73', '#3F5F80', '#8AA6C4', '#EE9542', '#C75D5D'];
 
 export class Confetti {
   private canvas: HTMLCanvasElement;

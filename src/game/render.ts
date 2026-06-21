@@ -68,7 +68,7 @@ function paintMountainSky(ctx: CanvasRenderingContext2D, w: number, h: number): 
   const g = ctx.createLinearGradient(0, 0, 0, h);
   g.addColorStop(0, C.mtnSkyTop);
   g.addColorStop(0.7, C.mtnSkyHorizon);
-  g.addColorStop(1, '#F8E1B5');
+  g.addColorStop(1, '#F8DCA6');
   ctx.fillStyle = g;
   ctx.fillRect(0, 0, w, h);
 
@@ -77,9 +77,9 @@ function paintMountainSky(ctx: CanvasRenderingContext2D, w: number, h: number): 
   const sunY = h * 0.55;
   const sunR = Math.min(w, h) * 0.35;
   const rg = ctx.createRadialGradient(sunX, sunY, 0, sunX, sunY, sunR);
-  rg.addColorStop(0, 'rgba(244,165,108,0.55)');
-  rg.addColorStop(0.4, 'rgba(244,165,108,0.18)');
-  rg.addColorStop(1, 'rgba(244,165,108,0)');
+  rg.addColorStop(0, 'rgba(238,149,66,0.55)');
+  rg.addColorStop(0.4, 'rgba(238,149,66,0.18)');
+  rg.addColorStop(1, 'rgba(238,149,66,0)');
   ctx.fillStyle = rg;
   ctx.fillRect(0, 0, w, h);
 }

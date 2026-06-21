@@ -803,12 +803,12 @@ function drawHeart(
 
 function goalColor(map: string): string {
   switch (map) {
-    case 'mountain': return '#F4A56C';
+    case 'mountain': return '#E0883C';
     case 'cave': return '#6FB5A8';
     case 'beach': return '#5BA8B8';
     case 'sky-beach': return '#5BA8B8';
     case 'car': return '#C75D5D';
-    default: return '#F4A56C';
+    default: return '#E0883C';
   }
 }
 

@@ -54,8 +54,8 @@ export function drawPlayer(
 function drawRobe(ctx: CanvasRenderingContext2D): void {
   // Robe body: A-line silhouette ~64x88, anchored at feet (0,0) at bottom-center.
   ctx.save();
-  // Outer (warm cream/orange)
-  ctx.fillStyle = '#F4A56C';
+  // Outer (warm amber — Father's Day)
+  ctx.fillStyle = '#E0883C';
   ctx.beginPath();
   // shoulders
   ctx.moveTo(-14, -78);
@@ -68,7 +68,7 @@ function drawRobe(ctx: CanvasRenderingContext2D): void {
   ctx.fill();
 
   // Inner robe shading (left side)
-  ctx.fillStyle = '#E89554';
+  ctx.fillStyle = '#CC7228';
   ctx.beginPath();
   ctx.moveTo(-14, -78);
   ctx.quadraticCurveTo(-22, -60, -28, -10);
