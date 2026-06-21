@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#b8d8e8"/>
+      <stop offset="60%"  stop-color="#fbefd9"/>
+      <stop offset="100%" stop-color="#fbefd9"/>
+    </linearGradient>
+    <linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#6b8cae"/>
+      <stop offset="100%" stop-color="#4d6886"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#sky)"/>
+  <circle cx="180" cy="80" r="56" fill="#f4a56c" opacity=".18"/>
+  <circle cx="180" cy="80" r="36" fill="#f4a56c" opacity=".85"/>
+  <path d="M-10 220 L70 130 L130 200 L200 110 L270 220 L270 260 L-10 260Z"
+        fill="#8b7aa8" opacity=".70"/>
+  <path d="M-10 240 L50 180 L110 220 L156 160 L220 220 L270 200 L270 260 L-10 260Z"
+        fill="url(#mtn)"/>
+  <!-- Anchor mark (replaces the Mother's Day heart). White halo underlay so it
+       reads against the mountains, warm-red anchor on top. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fffef8" stroke-width="15">
+      <circle cx="156" cy="112" r="9"/>
+      <line x1="156" y1="120" x2="156" y2="174"/>
+      <line x1="130" y1="132" x2="182" y2="132"/>
+      <path d="M124 150 Q124 178 156 178 Q188 178 188 150"/>
+      <line x1="124" y1="150" x2="114" y2="136"/>
+      <line x1="188" y1="150" x2="198" y2="136"/>
+    </g>
+    <g stroke="#c75d5d" stroke-width="9">
+      <circle cx="156" cy="112" r="9"/>
+      <line x1="156" y1="120" x2="156" y2="174"/>
+      <line x1="130" y1="132" x2="182" y2="132"/>
+      <path d="M124 150 Q124 178 156 178 Q188 178 188 150"/>
+      <line x1="124" y1="150" x2="114" y2="136"/>
+      <line x1="188" y1="150" x2="198" y2="136"/>
+    </g>
+  </g>
+</svg>

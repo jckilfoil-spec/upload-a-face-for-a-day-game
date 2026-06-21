@@ -1,0 +1,28 @@
+{
+  "name": "fathers-day-game",
+  "private": false,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "A warm, painted-style platformer where a kid uploads a photo of dad and watches him become the hero of his own little adventure. Built for Father's Day.",
+  "homepage": "https://github.com/jckilfoil-spec/fathers-day-game",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jckilfoil-spec/fathers-day-game"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10",
+    "vitest": "^2.1.4",
+    "jsdom": "^25.0.1",
+    "@types/node": "^22.9.0"
+  }
+}
