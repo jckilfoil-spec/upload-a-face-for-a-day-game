@@ -23,7 +23,7 @@ npx vitest run -t "honors jump-buffer"
 
 `npm run build` runs `tsc --noEmit` first, so a successful `build` implies a clean typecheck.
 
-Deployment: pushes to `main` auto-deploy to GitHub Pages via `.github/workflows/pages.yml`. Live at `https://jckilfoil-spec.github.io/fathers-day-game/`.
+Deployment: pushes to `main` auto-deploy to GitHub Pages via `.github/workflows/pages.yml`. Live at `https://jckilfoil-spec.github.io/upload-a-face-for-a-day-game/`.
 
 ## Architecture
 

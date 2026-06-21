@@ -6,7 +6,7 @@ import { sfx } from '../audio/sounds.js';
 import { formatTime } from '../util/time.js';
 import { track } from '../analytics.js';
 
-const SHARE_URL = 'https://jckilfoil-spec.github.io/fathers-day-game/';
+const SHARE_URL = 'https://jckilfoil-spec.github.io/upload-a-face-for-a-day-game/';
 const SHARE_TITLE = "Happy Father's Day! ⚓";
 const SHARE_TEXT = "Happy Father's Day! ⚓ Made you something — check it out:";
 const COPIED_DURATION_MS = 2000;
@@ -79,7 +79,7 @@ export const winScreen: Screen = (root, nav, route) => {
 
   const sourceLink = el('a', {
     class: 'source-link',
-    href: 'https://github.com/jckilfoil-spec/fathers-day-game',
+    href: 'https://github.com/jckilfoil-spec/upload-a-face-for-a-day-game',
     target: '_blank',
     rel: 'noopener',
   }, [

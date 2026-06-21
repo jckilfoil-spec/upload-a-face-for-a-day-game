@@ -2,14 +2,14 @@
    These are the only color/spacing values used in the app; everything composes from here. */
 
 :root {
-  /* Mountain palette (Air Nomad) */
-  --c-mtn-sky-top: #b8d8e8;
-  --c-mtn-sky-horizon: #fbefd9;
-  --c-mtn-sunset: #f4a56c;
-  --c-mtn-far-peaks: #8b7aa8;
-  --c-mtn-near-peaks: #6b8cae;
-  --c-mtn-snow: #fafafa;
-  --c-mtn-rock: #7d7068;
+  /* Mountain palette (Father's Day — golden-hour denim) */
+  --c-mtn-sky-top: #5e93b5;
+  --c-mtn-sky-horizon: #f8dca6;
+  --c-mtn-sunset: #ee9542;
+  --c-mtn-far-peaks: #8aa6c4;
+  --c-mtn-near-peaks: #3f5f80;
+  --c-mtn-snow: #fbf4e6;
+  --c-mtn-rock: #6f5e50;
 
   /* Cave palette (Earth Kingdom) */
   --c-cave-deep: #2a1f1a;
@@ -21,18 +21,18 @@
   --c-cave-moss: #4a6b3a;
 
   /* UI palette (shared) */
-  --c-primary: #f4a56c;
-  --c-primary-hover: #e89554;
-  --c-secondary-bg: #fbefd9;
+  --c-primary: #e0883c;
+  --c-primary-hover: #cc7228;
+  --c-secondary-bg: #f6e4c4;
   --c-secondary-text: #5c3a28;
   --c-card: #fffef8;
   --c-text: #2a1f1a;
   --c-text-muted: #7d7068;
   --c-danger: #c75d5d;
-  --c-success: #7ba888;
+  --c-success: #5f9a73;
 
   /* Backgrounds */
-  --bg-app: linear-gradient(180deg, #b8d8e8 0%, #fbefd9 100%);
+  --bg-app: linear-gradient(180deg, #5e93b5 0%, #f8dca6 100%);
 
   /* Typography */
   --font-display: 'Fredoka', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -56,7 +56,7 @@
   /* Shadows */
   --shadow-card: 0 4px 14px rgba(42, 31, 26, 0.08), 0 1px 3px rgba(42, 31, 26, 0.06);
   --shadow-card-hover: 0 12px 28px rgba(42, 31, 26, 0.14), 0 2px 4px rgba(42, 31, 26, 0.08);
-  --shadow-button: 0 4px 0 rgba(232, 149, 84, 0.55), 0 6px 14px rgba(42, 31, 26, 0.18);
+  --shadow-button: 0 4px 0 rgba(204, 114, 40, 0.55), 0 6px 14px rgba(42, 31, 26, 0.18);
 
   /* Motion */
   --ease-bouncy: cubic-bezier(0.34, 1.56, 0.64, 1);

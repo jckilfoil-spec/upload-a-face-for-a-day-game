@@ -20,13 +20,13 @@ export interface SceneOpts {
 }
 
 const C = {
-  mtnSkyTop: '#B8D8E8',
-  mtnSkyHorizon: '#FBEFD9',
-  mtnSunset: '#F4A56C',
-  mtnFar: '#8B7AA8',
-  mtnNear: '#6B8CAE',
-  mtnSnow: '#FAFAFA',
-  mtnRock: '#7D7068',
+  mtnSkyTop: '#5E93B5',
+  mtnSkyHorizon: '#F8DCA6',
+  mtnSunset: '#EE9542',
+  mtnFar: '#8AA6C4',
+  mtnNear: '#3F5F80',
+  mtnSnow: '#FBF4E6',
+  mtnRock: '#6F5E50',
   caveDeep: '#2A1F1A',
   caveWall: '#5C3A28',
   caveStalactite: '#8B5E3C',

@@ -32,7 +32,7 @@ export const titleScreen: Screen = (root, nav) => {
   // Same pattern as the win screen: visible on small phones, out-of-the-way on tall desktops.
   const sourceLink = el('a', {
     class: 'source-link',
-    href: 'https://github.com/jckilfoil-spec/fathers-day-game',
+    href: 'https://github.com/jckilfoil-spec/upload-a-face-for-a-day-game',
     target: '_blank',
     rel: 'noopener',
   }, [

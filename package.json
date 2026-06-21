@@ -1,14 +1,14 @@
 {
-  "name": "fathers-day-game",
+  "name": "upload-a-face-for-a-day-game",
   "private": false,
   "version": "1.0.0",
   "type": "module",
   "license": "MIT",
   "description": "A warm, painted-style platformer where a kid uploads a photo of dad and watches him become the hero of his own little adventure. Built for Father's Day.",
-  "homepage": "https://github.com/jckilfoil-spec/fathers-day-game",
+  "homepage": "https://github.com/jckilfoil-spec/upload-a-face-for-a-day-game",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jckilfoil-spec/fathers-day-game"
+    "url": "https://github.com/jckilfoil-spec/upload-a-face-for-a-day-game"
   },
   "scripts": {
     "dev": "vite",

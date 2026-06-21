@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%"   stop-color="#b8d8e8"/>
-      <stop offset="60%"  stop-color="#fbefd9"/>
-      <stop offset="100%" stop-color="#fbefd9"/>
+      <stop offset="0%"   stop-color="#5e93b5"/>
+      <stop offset="60%"  stop-color="#f8dca6"/>
+      <stop offset="100%" stop-color="#f8dca6"/>
     </linearGradient>
     <linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%"   stop-color="#6b8cae"/>
-      <stop offset="100%" stop-color="#4d6886"/>
+      <stop offset="0%"   stop-color="#3f5f80"/>
+      <stop offset="100%" stop-color="#2e4a66"/>
     </linearGradient>
   </defs>
   <rect width="256" height="256" fill="url(#sky)"/>
-  <circle cx="180" cy="80" r="56" fill="#f4a56c" opacity=".18"/>
-  <circle cx="180" cy="80" r="36" fill="#f4a56c" opacity=".85"/>
+  <circle cx="180" cy="80" r="56" fill="#ee9542" opacity=".18"/>
+  <circle cx="180" cy="80" r="36" fill="#ee9542" opacity=".85"/>
   <path d="M-10 220 L70 130 L130 200 L200 110 L270 220 L270 260 L-10 260Z"
-        fill="#8b7aa8" opacity=".70"/>
+        fill="#8aa6c4" opacity=".70"/>
   <path d="M-10 240 L50 180 L110 220 L156 160 L220 220 L270 200 L270 260 L-10 260Z"
         fill="url(#mtn)"/>
   <!-- Anchor mark (replaces the Mother's Day heart). White halo underlay so it
